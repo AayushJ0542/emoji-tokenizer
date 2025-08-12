@@ -1,6 +1,10 @@
 # 🎭 Emoji Tokenizer
 
 A modern web-based tokenizer that converts text into emoji tokens and back, built with vanilla JavaScript. Perfect for demonstrating tokenization concepts or creating unique text representations using emojis.
+ 
+## 🌐 Live Demo
+
+**Demo:** [https://aayushj0542.github.io/emoji-tokenizer/](https://aayushj0542.github.io/emoji-tokenizer/)
 
 ![Emoji Tokenizer Demo](https://img.shields.io/badge/Demo-Live-brightgreen)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-yellow)
