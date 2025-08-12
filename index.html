@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emoji Tokenizer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎭 Emoji Tokenizer</h1>
+            <p>Transform text into emojis and back using a custom vocabulary mapping</p>
+        </div>
+
+        <div class="main-content">
+            <div class="tokenizer-section">
+                <div class="input-section">
+                    <div class="section-header">
+                        <h2 class="section-title">Input Text</h2>
+                        <div class="token-count" id="inputCount">0 characters</div>
+                    </div>
+                    <div class="textarea-container">
+                        <textarea 
+                            id="inputText" 
+                            placeholder="Enter your text here to tokenize into emojis..."
+                            spellcheck="false"
+                        ></textarea>
+                        <button class="copy-btn" onclick="copyText('inputText')">📋 Copy</button>
+                    </div>
+                </div>
+
+                <div class="output-section">
+                    <div class="section-header">
+                        <h2 class="section-title">Emoji Tokens</h2>
+                        <div class="token-count" id="outputCount">0 tokens</div>
+                    </div>
+                    <div class="textarea-container">
+                        <div id="outputText" class="output-area"></div>
+                        <button class="copy-btn" onclick="copyText('outputText')">📋 Copy</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="controls">
+                <button class="btn btn-primary" onclick="encodeText()">🚀 Encode to Emojis</button>
+                <button class="btn btn-primary" onclick="decodeText()">🔄 Decode from Emojis</button>
+                <button class="btn btn-secondary" onclick="clearAll()">🗑️ Clear All</button>
+                <button class="btn btn-secondary" onclick="loadExample()">📝 Load Example</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="notification" id="notification"></div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
